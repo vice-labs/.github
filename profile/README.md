@@ -2,7 +2,7 @@
 
 We make FiveM scripts, MLOs and asset packs for **ESX, QBCore and Qbox**.
 
-**[Store](https://vice-labs.com/scripts)** · **[All Access](https://vice-labs.com/subscription)** · **[Guides](https://vice-labs.com/guides)** · **[Support](https://vice-labs.com/support)** · **[Discord](https://discord.gg/vicelabs)** · **[YouTube](https://www.youtube.com/@vicedevs)**
+**[Store](https://vice-labs.com/scripts)** · **[All Access](https://vice-labs.com/subscription)** · **[Guides](https://vice-labs.com/guides)** · **[Support](https://vice-labs.com/support)** · **[Discord](https://discord.gg/vicelabs)** · **[YouTube](https://www.youtube.com/@vicelabs_store)**
 
 ## Our releases
 
